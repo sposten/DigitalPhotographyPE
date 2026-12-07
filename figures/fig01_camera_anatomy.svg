@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img">
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" fill="#ffffff" rx="8"/>
+  <rect x="8" y="8" width="744" height="324" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <rect x="330" y="90" width="235" height="175" fill="#e2e8f0" stroke="#0f172a" stroke-width="2" rx="10"/>
+  <path d="M 415 90 L 430 48 L 545 48 L 560 90 Z" fill="#cbd5e1" stroke="#0f172a" stroke-width="2"/>
+  <rect x="545" y="55" width="28" height="26" fill="#0f172a" rx="4"/>
+  <rect x="445" y="57" width="82" height="22" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" rx="3"/>
+  <text x="486" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">EVF Screen</text>
+  <rect x="115" y="106" width="215" height="143" fill="#f1f5f9" stroke="#0f172a" stroke-width="2" rx="6"/>
+  <rect x="322" y="114" width="12" height="127" fill="#94a3b8" stroke="#0f172a" stroke-width="1.5"/>
+  <path d="M 140 116 Q 160 177 140 238 Q 130 177 140 116 Z" fill="#93c5fd" fill-opacity="0.55" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M 272 122 Q 288 177 272 232 Q 260 177 272 122 Z" fill="#93c5fd" fill-opacity="0.55" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="206" y="110" width="10" height="44" fill="#0f172a" rx="2"/>
+  <rect x="206" y="201" width="10" height="44" fill="#0f172a" rx="2"/>
+  <line x1="25" y1="138" x2="140" y2="138" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <line x1="25" y1="177" x2="135" y2="177" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <line x1="25" y1="216" x2="140" y2="216" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <polyline points="145,138 211,160 272,158 418,177" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="145" y1="177" x2="418" y2="177" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <polyline points="145,216 211,195 272,197 418,177" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="392" y1="112" x2="392" y2="152" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="392" y1="203" x2="392" y2="243" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="392" y1="152" x2="392" y2="203" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="416" y="132" width="6" height="90" fill="#16a34a" rx="1"/>
+  <rect x="422" y="128" width="12" height="98" fill="#2563eb" stroke="#0f172a" stroke-width="1.5" rx="2"/>
+  <line x1="428" y1="114" x2="428" y2="125" stroke="#7c3aed" stroke-width="1.8"/>
+  <line x1="428" y1="229" x2="428" y2="240" stroke="#7c3aed" stroke-width="1.8"/>
+  <rect x="466" y="148" width="68" height="58" fill="#0f172a" rx="6"/>
+  <text x="500" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">Image</text>
+  <text x="500" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">Processor</text>
+  <line x1="436" y1="177" x2="462" y2="177" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <polyline points="500,148 500,83" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <rect x="559" y="116" width="10" height="122" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" rx="2"/>
+  <line x1="534" y1="177" x2="555" y2="177" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <rect x="598" y="42" width="140" height="132" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" rx="6"/>
+  <text x="668" y="61" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Bayer Color Filter</text>
+  <rect x="632" y="70" width="17" height="17" fill="#dc2626" fill-opacity="0.82" rx="2"/>
+  <text x="640.5" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">R</text>
+  <rect x="650" y="70" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="658.5" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="668" y="70" width="17" height="17" fill="#dc2626" fill-opacity="0.82" rx="2"/>
+  <text x="676.5" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">R</text>
+  <rect x="686" y="70" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="694.5" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="632" y="88" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="640.5" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="650" y="88" width="17" height="17" fill="#2563eb" fill-opacity="0.82" rx="2"/>
+  <text x="658.5" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">B</text>
+  <rect x="668" y="88" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="676.5" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="686" y="88" width="17" height="17" fill="#2563eb" fill-opacity="0.82" rx="2"/>
+  <text x="694.5" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">B</text>
+  <rect x="632" y="106" width="17" height="17" fill="#dc2626" fill-opacity="0.82" rx="2"/>
+  <text x="640.5" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">R</text>
+  <rect x="650" y="106" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="658.5" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="668" y="106" width="17" height="17" fill="#dc2626" fill-opacity="0.82" rx="2"/>
+  <text x="676.5" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">R</text>
+  <rect x="686" y="106" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="694.5" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="632" y="124" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="640.5" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="650" y="124" width="17" height="17" fill="#2563eb" fill-opacity="0.82" rx="2"/>
+  <text x="658.5" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">B</text>
+  <rect x="668" y="124" width="17" height="17" fill="#16a34a" fill-opacity="0.82" rx="2"/>
+  <text x="676.5" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">G</text>
+  <rect x="686" y="124" width="17" height="17" fill="#2563eb" fill-opacity="0.82" rx="2"/>
+  <text x="694.5" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#ffffff">B</text>
+  <text x="668" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">50% Green, 25% Red,</text>
+  <text x="668" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">25% Blue photosites</text>
+  <rect x="598" y="198" width="140" height="66" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" rx="6"/>
+  <text x="668" y="219" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#16a34a">Memory Card</text>
+  <text x="668" y="236" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#0f172a">RAW (12/14-bit) or</text>
+  <text x="668" y="250" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#0f172a">JPEG / HEIF (8/10-bit)</text>
+  <polyline points="500,206 500,232 594,232" fill="none" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <text x="58" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#d97706">Light Rays</text>
+  <text x="58" y="127" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">from scene</text>
+  <line x1="145" y1="58" x2="145" y2="114" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="145" cy="114" r="2.5" fill="#2563eb"/>
+  <text x="145" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">Glass Elements</text>
+  <text x="145" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Focuses light</text>
+  <line x1="238" y1="58" x2="211" y2="108" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="211" cy="108" r="2.5" fill="#0f172a"/>
+  <text x="238" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Aperture Blades</text>
+  <text x="238" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Controls light + DoF</text>
+  <line x1="368" y1="58" x2="392" y2="108" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="392" cy="108" r="2.5" fill="#dc2626"/>
+  <text x="368" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#dc2626">Shutter</text>
+  <text x="368" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Controls exposure time</text>
+  <line x1="210" y1="292" x2="328" y2="242" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="328" cy="242" r="2.5" fill="#475569"/>
+  <text x="210" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">Lens Mount</text>
+  <text x="210" y="318" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Interchangeable lenses</text>
+  <line x1="426" y1="292" x2="426" y2="242" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="426" cy="242" r="2.5" fill="#2563eb"/>
+  <text x="426" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">CMOS Sensor + IBIS</text>
+  <text x="426" y="318" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Turns photons into data</text>
+  <line x1="564" y1="292" x2="564" y2="240" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="564" cy="240" r="2.5" fill="#2563eb"/>
+  <text x="564" y="305" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">Rear LCD</text>
+  <text x="564" y="318" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#475569">Live view &amp; review</text>
+</svg>

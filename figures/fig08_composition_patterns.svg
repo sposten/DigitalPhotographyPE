@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 342" width="760" height="342" role="img">
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="342" fill="#ffffff" rx="8"/>
+  <rect x="8" y="8" width="744" height="326" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="380" y="33" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Four High-Impact Composition Tools (Beyond Pointing &amp; Centering)</text>
+  <rect x="24" y="64" width="166" height="114" fill="#ffffff" stroke="#0f172a" stroke-width="2" rx="3"/>
+  <text x="107.0" y="56" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">1. Rule of Thirds</text>
+  <text x="107.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#0f172a">Place horizon &amp; eyes on</text>
+  <text x="107.0" y="207" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">third lines; leave room to look</text>
+  <line x1="79.3" y1="64" x2="79.3" y2="178" stroke="#93c5fd" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="24" y1="102.0" x2="190" y2="102.0" stroke="#93c5fd" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="134.7" y1="64" x2="134.7" y2="178" stroke="#93c5fd" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="24" y1="140.0" x2="190" y2="140.0" stroke="#93c5fd" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <rect x="25" y="140.0" width="164" height="37.0" fill="#f0fdf4"/>
+  <circle cx="134.7" cy="102.0" r="9" fill="#2563eb"/>
+  <line x1="134.7" y1="111.0" x2="134.7" y2="146.0" stroke="#2563eb" stroke-width="3"/>
+  <line x1="120.7" y1="102.0" x2="52.0" y2="102.0" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <rect x="206" y="64" width="166" height="114" fill="#ffffff" stroke="#0f172a" stroke-width="2" rx="3"/>
+  <text x="289.0" y="56" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#16a34a">2. Leading Lines</text>
+  <text x="289.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#0f172a">Roads, rails &amp; shadows guide</text>
+  <text x="289.0" y="207" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">the viewer straight to the subject</text>
+  <rect x="207" y="65" width="164" height="47.879999999999995" fill="#eff6ff"/>
+  <polygon points="224,177 298.28,111.88 306.28,111.88 362,177" fill="#e2e8f0" stroke="#16a34a" stroke-width="1.8"/>
+  <line x1="207" y1="146.1" x2="298.3" y2="111.9" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <line x1="371" y1="138.1" x2="306.3" y2="111.9" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <circle cx="302.3" cy="107.9" r="8" fill="#dc2626"/>
+  <rect x="388" y="64" width="166" height="114" fill="#ffffff" stroke="#0f172a" stroke-width="2" rx="3"/>
+  <text x="471.0" y="56" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#7c3aed">3. Natural Framing</text>
+  <text x="471.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#0f172a">Doorways, arches &amp; branches</text>
+  <text x="471.0" y="207" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">add instant foreground depth</text>
+  <path d="M 389 65 H 553 V 177 H 528 V 112 A 57 38 0 0 0 414 112 V 177 H 389 Z" fill="#334155"/>
+  <circle cx="471.0" cy="132" r="12" fill="#d97706"/>
+  <line x1="471.0" y1="144" x2="471.0" y2="170" stroke="#d97706" stroke-width="4"/>
+  <rect x="570" y="64" width="166" height="114" fill="#ffffff" stroke="#0f172a" stroke-width="2" rx="3"/>
+  <text x="653.0" y="56" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#dc2626">4. Figure-Ground</text>
+  <text x="653.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#0f172a">Light subject on dark backdrop</text>
+  <text x="653.0" y="207" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">(or dark on light) = instant pop</text>
+  <rect x="571" y="65" width="164" height="112" fill="#1e293b"/>
+  <circle cx="686.2" cy="123.3" r="15" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <text x="592" y="125.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#94a3b8">Negative space</text>
+  <rect x="24" y="232" width="712" height="88" fill="#ffffff" stroke="#2563eb" stroke-width="1.4" rx="6"/>
+  <text x="38" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">The Pro Habit: "Work the Scene" Instead of Taking One Standing-Height Snap</text>
+  <text x="38" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">1. Edge Patrol</text>
+  <text x="38" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">Scan all 4 borders for</text>
+  <text x="38" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">stray poles or clutter</text>
+  <line x1="202" y1="264" x2="202" y2="308" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="214" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">2. Change Height</text>
+  <text x="214" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">Crouch low or step up—</text>
+  <text x="214" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">eye level looks ordinary</text>
+  <line x1="378" y1="264" x2="378" y2="308" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="390" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">3. Simplify</text>
+  <text x="390" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">Step closer or shift angle</text>
+  <text x="390" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">to clean the background</text>
+  <line x1="554" y1="264" x2="554" y2="308" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="566" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f172a">4. Wait for Moment</text>
+  <text x="566" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">Hold your frame until</text>
+  <text x="566" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">gesture &amp; light align</text>
+</svg>

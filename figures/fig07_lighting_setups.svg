@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" width="760" height="395" role="img">
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="395" fill="#ffffff" rx="8"/>
+  <rect x="8" y="8" width="744" height="379" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
+  <text x="380" y="33" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Overhead Lighting Diagrams: Natural Window Light, Bounce Flash &amp; Classic Patterns</text>
+  <rect x="22" y="46" width="352" height="146" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" rx="6"/>
+  <text x="34" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2563eb">1. Window Light + White Reflector (Top View)</text>
+  <text x="34" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">Turn off ceiling lights · Subject 45° to window</text>
+  <rect x="36" y="92" width="10" height="78" fill="#93c5fd" stroke="#2563eb" stroke-width="2" rx="2"/>
+  <text x="52" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#2563eb">Large Window</text>
+  <line x1="50" y1="106" x2="176" y2="106" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-amber)"/>
+  <line x1="50" y1="126" x2="176" y2="126" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-amber)"/>
+  <line x1="50" y1="146" x2="176" y2="146" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-amber)"/>
+  <circle cx="198" cy="126" r="12" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="191.7" cy="139.6" r="3.2" fill="#0f172a"/>
+  <line x1="258" y1="100" x2="278" y2="152" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+  <text x="284" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#16a34a">White Reflector</text>
+  <text x="284" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" fill="#475569">(fills shadows)</text>
+  <line x1="258" y1="126" x2="216" y2="126" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrow-green)"/>
+  <rect x="185" y="151" width="26" height="18" fill="#0f172a" rx="3"/>
+  <rect x="192" y="146" width="12" height="5" fill="#475569" rx="1"/>
+  <text x="198" y="180" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#0f172a">Camera</text>
+  <rect x="386" y="46" width="352" height="146" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" rx="6"/>
+  <text x="398" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#d97706">2. Bounce Flash off Ceiling/Wall (Side View)</text>
+  <text x="398" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">Turns a tiny harsh strobe into a giant overhead softbox</text>
+  <line x1="402" y1="96" x2="722" y2="96" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="562" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#475569">White Ceiling (Acts as Giant Softbox)</text>
+  <rect x="424" y="144" width="28" height="18" fill="#0f172a" rx="3"/>
+  <polygon points="434,144 446,128 456,133 444,144" fill="#d97706" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="438" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#0f172a">Camera + Flash</text>
+  <circle cx="670" cy="136" r="10" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="670" y1="146" x2="670" y2="170" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="670" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#0f172a">Subject</text>
+  <line x1="452" y1="130" x2="554" y2="98" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <polygon points="545,97 575,97 682,158 648,158" fill="#d97706" fill-opacity="0.16"/>
+  <line x1="560" y1="99" x2="656" y2="132" stroke="#d97706" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrow-amber)"/>
+  <text x="556" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#d97706">Soft, broad spread</text>
+  <rect x="22" y="204" width="716" height="174" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" rx="6"/>
+  <text x="34" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#7c3aed">3. The Four Classic Portrait Lighting Positions (Move One Key Light Around the Subject)</text>
+  <text x="34" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">Each position shifts the nose shadow and mood without buying extra lights</text>
+  <text x="112" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a">Butterfly / Paramount</text>
+  <circle cx="112" cy="290" r="34" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="112" cy="290" r="12" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="112.0" cy="305.0" r="3.2" fill="#0f172a"/>
+  <circle cx="112" cy="320" r="7.5" fill="#d97706" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="112" y1="320" x2="112.0" y2="302.6" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <rect x="103" y="326" width="18" height="8" fill="#0f172a" rx="2"/>
+  <text x="112" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">Directly in front &amp; high</text>
+  <text x="112" y="365" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7c3aed">Even, flattering cheek glow</text>
+  <line x1="200" y1="248" x2="200" y2="368" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="288" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a">Loop Lighting</text>
+  <circle cx="288" cy="290" r="34" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="288" cy="290" r="12" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="288.0" cy="305.0" r="3.2" fill="#0f172a"/>
+  <circle cx="264" cy="312" r="7.5" fill="#d97706" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="264" y1="312" x2="277.9" y2="299.2" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <rect x="279" y="326" width="18" height="8" fill="#0f172a" rx="2"/>
+  <text x="288" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">30°–45° off-axis, high</text>
+  <text x="288" y="365" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7c3aed">Go-to everyday portrait light</text>
+  <line x1="376" y1="248" x2="376" y2="368" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="464" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a">Rembrandt Lighting</text>
+  <circle cx="464" cy="290" r="34" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="464" cy="290" r="12" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="464.0" cy="305.0" r="3.2" fill="#0f172a"/>
+  <circle cx="433" cy="304" r="7.5" fill="#d97706" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="433" y1="304" x2="451.0" y2="295.9" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <rect x="455" y="326" width="18" height="8" fill="#0f172a" rx="2"/>
+  <text x="464" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">45°–60° off-axis, high</text>
+  <text x="464" y="365" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7c3aed">Light triangle on shadow cheek</text>
+  <line x1="552" y1="248" x2="552" y2="368" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="640" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0f172a">Split Lighting</text>
+  <circle cx="640" cy="290" r="34" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="640" cy="290" r="12" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="640.0" cy="305.0" r="3.2" fill="#0f172a"/>
+  <circle cx="606" cy="290" r="7.5" fill="#d97706" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="606" y1="290" x2="625.7" y2="290.0" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <rect x="631" y="326" width="18" height="8" fill="#0f172a" rx="2"/>
+  <text x="640" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" fill="#475569">90° straight to the side</text>
+  <text x="640" y="365" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7c3aed">Dramatic half-lit, half-dark</text>
+</svg>
