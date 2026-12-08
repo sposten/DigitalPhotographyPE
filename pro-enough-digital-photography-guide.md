@@ -10,7 +10,7 @@ Everything in this guide builds toward one real-world capstone in **Part 5: One 
 
 Let's get you out of Auto and making photographs on purpose.
 
-*Last updated: December 2026. The latest edition always lives at [proenough.com/guides3](https://proenough.com/guides3/). Camera models, memory card standards, and editing software subscriptions evolve quickly, so check current specs before buying hardware—the light, optics, and craft in these pages are timeless.*
+*Last updated: December 2026. The latest edition always lives at [proenough.com/guides](https://proenough.com/guides/). Camera models, memory card standards, and editing software subscriptions evolve quickly, so check current specs before buying hardware—the light, optics, and craft in these pages are timeless.*
 
 ---
 
@@ -1035,7 +1035,7 @@ Just because a photo is *legal* does not automatically make it *kind*. Follow th
 - **Commercial use** (selling a photo to advertise a product, brand, brochure, or stock agency) almost always requires a signed **Model Release** from every recognizable person in the frame—and a **Property Release** for private recognizable buildings, trademarks, or artwork!
 
 #### 4. Drones, Copyright, Watermarks & EXIF Privacy
-- **Drones:** Aerial cameras come with strict aviation rules (in the U.S., the **FAA** requires recreational pilots to pass the free **TRUST** safety test, register drones over 250 grams, check controlled airspace via **B4UFLY / LAANC**, and stay completely out of National Parks and over crowds; any paid/commercial flight requires a **Part 107** license).
+- **Drones:** Aerial cameras come with strict aviation rules (in the U.S., the **FAA** requires recreational pilots to pass the free **TRUST** safety test, register drones over 250 grams (registered drones must also broadcast **Remote ID**, built in or via a clip-on module), check controlled airspace via **B4UFLY / LAANC**, and stay completely out of National Parks and over crowds; any paid/commercial flight requires a **Part 107** license).
 - **Copyright:** The moment you press the shutter, **you own the copyright** to your photograph automatically (formal registration adds extra legal teeth if you ever sell commercial work).
 - **Watermarks:** Skip giant translucent logos stamped across the middle of your photos—they distract viewers from your work and take AI tools two seconds to erase anyway. Put your name cleanly in the file's **EXIF/IPTC copyright metadata** instead!
 - **GPS / EXIF Privacy:** Smartphones (and GPS-equipped cameras) embed exact latitude and longitude coordinates inside image metadata. Many social platforms strip GPS on upload, while direct file sharing, email, and forums often leave it intact! **Strip GPS location metadata** before posting photos taken at your home, your kids' school, or sensitive wildlife nests (nesting owls and endangered spots get trampled fast when exact GPS pins leak!).
@@ -1392,4 +1392,4 @@ You are going to come home from a great afternoon with a crooked horizon, a miss
 
 ---
 
-*© 2026 Sam Posten, ProEnough LLC. Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit "Sam Posten, ProEnough LLC (proenough.com)" and share adaptations under the same license. Latest edition: [proenough.com/guides3](https://proenough.com/guides3/) · [github.com/sposten/DigitalPhotographyPE](https://github.com/sposten/DigitalPhotographyPE).*
+*© 2026 Sam Posten, ProEnough LLC. Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit "Sam Posten, ProEnough LLC (proenough.com)" and share adaptations under the same license. Latest edition: [proenough.com/guides](https://proenough.com/guides/) · [github.com/sposten/DigitalPhotographyPE](https://github.com/sposten/DigitalPhotographyPE).*
